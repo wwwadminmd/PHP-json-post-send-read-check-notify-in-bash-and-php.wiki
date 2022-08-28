@@ -12,7 +12,7 @@ What is need for this to work:
    request, this php script will write the Data to a file called: result_*.txt.
 3. On servers that you need to send Json Post PHP Request we need to upload and then run the json-send.php or json-send.sh. You can choice Bash or PHP 
    script.
-4. Script called check.sh will check all the result_*.txt in directory for a Keyword - SERVER 1 OK (You can change the keywork at start of the script).
+4. Script called check.sh will check all the result_*.txt in directory for a Keyword - SERVER 1 OK (You can change the keyword at start of the script).
 5. To secure your folder on server where read.php is situated, need to deny indexing of root web directory to do so, open bash terminal and do:
      cd /etc/apache2/
      nano apache2.conf or httpd.conf
