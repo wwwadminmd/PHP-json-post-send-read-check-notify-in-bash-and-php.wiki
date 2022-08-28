@@ -1,1 +1,1 @@
-.
+https://github.com/wwwadminmd/PHP-json-post-send-read-check-notify-in-bash-and-php/blob/main/README
