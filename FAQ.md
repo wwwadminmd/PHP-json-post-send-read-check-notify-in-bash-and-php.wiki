@@ -1,5 +1,11 @@
 Welcome to the PHP-json-post-send-read-check-notify-in-bash-and-php wiki!
 
+ -Project Scope: To send some text data from diferent servers to one server that will parse the request and notify via email with no additional programs. 
+ -Project in production scope: I have multiple linux servers that make backups every day and notify me on email, now I have too many servers to monitor 
+  and I decide to make a "backup monitoring and notification of multiple servers" by make every server at the end of backup process to send JSON POST 
+  Request to specified server that will check all responses once per day and notify me who is Success and who is Fail. In that way I will check only one 
+  email to see Backup jobs status of every server.
+
 Sources:
 https://thisinterestsme.com/sending-json-via-post-php
 https://stackoverflow.com/questions/7172784/how-do-i-post-json-data-with-curl
