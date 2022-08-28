@@ -1,8 +1,9 @@
 Welcome to the PHP-json-post-send-read-check-notify-in-bash-and-php wiki!
 
-Sources: thisinterestsme.com/sending-json-via-post-php
-         stackoverflow.com/questions/7172784/how-do-i-post-json-data-with-curl
-         www.codehref.com/php-save-post-data-to-file
+Sources:
+ thisinterestsme.com/sending-json-via-post-php
+ stackoverflow.com/questions/7172784/how-do-i-post-json-data-with-curl
+ www.codehref.com/php-save-post-data-to-file
 
 What is need for this to work:
 
